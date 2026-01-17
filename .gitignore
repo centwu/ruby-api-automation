@@ -1,0 +1,60 @@
+# Ruby
+*.gem
+*.rbc
+/.config
+/.bundle
+/vendor/bundle
+/log/*
+/tmp/*
+/coverage/*
+/pkg
+/rdoc
+/.yardoc
+
+# OS generated files
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# IDE / Editor
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# Environment files
+.env
+.env.*.local
+.env.test
+
+# Bundler
+/.bundle
+Gemfile.lock
+
+# Test / Coverage
+spec/reports/
+coverage/
+*.resultset.json
+rspec-*.xml
+
+# Mac specific
+.AppleDouble
+.LSOverride
+
+# Node (if using JS for frontend / build scripts)
+node_modules/
+dist/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+
+# Ignore logs
+*.log
+
+# Ignore temporary files
+*.tmp
+
+# RSpec example status persistence
+spec/examples.txt
